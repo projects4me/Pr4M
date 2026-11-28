@@ -17,7 +17,7 @@ argument-hint: "<repo> <pr-number> [issue-number]"
    - failing CI on the PR head.
 
    Treat each of them as review feedback. Only when all three are clear is there nothing to address.
-2. For each thread, comment or failing check, decide: change, or explain (with evidence) why not. Treat reviewer direction as a standing rule: if it generalises (e.g. "no custom REST actions"), save it to memory `gaia-rest-and-testing-rules` (or a new feedback memory). When a valid CodeRabbit finding belongs to a class not yet in `.claude/rules/` (`gaia-correctness.md`, `gaia-dev-tooling.md`, `prometheus-async-a11y.md`, `api-tester.md`), add one rule line citing the PR in the same change.
+2. For each thread, comment or failing check, decide: change, or explain (with evidence) why not. Treat reviewer direction as a standing rule: if it generalises (e.g. "no custom REST actions"), save it to memory `gaia-rest-and-testing-rules` (or a new feedback memory). When a valid review finding belongs to a class not yet in `.claude/rules/` (`gaia-correctness.md`, `gaia-dev-tooling.md`, `prometheus-async-a11y.md`, `api-tester.md`), add one rule line citing the PR in the same change.
 3. Make the changes on the existing branch (`git checkout claude-issue-<issue>`). Prefer reverting to `origin/dev` over hand-undoing.
    While fixing, check with `dev-tools/ai/ai test <repo> --changed` (seconds); before committing, the full
    `dev-tools/ai/ai test <repo>` via the `test-runner` agent.
