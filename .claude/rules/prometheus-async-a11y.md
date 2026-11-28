@@ -3,7 +3,7 @@ paths:
   - "prometheus/app/**"
 ---
 
-# Prometheus async, rollback and accessibility (from CodeRabbit findings on prometheus #526–577)
+# Prometheus async, rollback and accessibility (from review findings on prometheus #526–577)
 
 - **Latest request wins:** an older response must never overwrite newer state (p544/545/546/553). Default: an ember-concurrency `restartable` task. It is imported in 7 files but not declared in `package.json` (transitive only), so ask the reviewer to declare it before spreading its use; until then a request counter that ignores stale results is acceptable.
 - **Drop the second submit:** a save/submit handler ignores calls while one is pending (`dropTask`, or a pending flag reset in `finally`) and disables its button (p528/561).

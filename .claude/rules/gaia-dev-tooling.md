@@ -3,7 +3,7 @@ paths:
   - "gaia/tools/gaia-dev/**"
 ---
 
-# gaia-dev tooling (from CodeRabbit findings on gaia #206/209/211/212)
+# gaia-dev tooling (from review findings on gaia #206/209/211/212)
 
 - Check the result of every `file_put_contents`, `json_encode`, `rename`, `mkdir` and regeneration step; a false return is a failure, not success (g206/211/212).
 - Exit non-zero on any failure and print the cause to stderr; never print "done" after a failed step (g206/211).

@@ -4,7 +4,7 @@ paths:
   - "gaia/app/**"
 ---
 
-# Gaia correctness (from CodeRabbit findings on gaia #189–234)
+# Gaia correctness (from review findings on gaia #189–234)
 
 For each input, write, endpoint and permission you add, ask what happens on odd input, failure, repeat and a user without permission.
 
