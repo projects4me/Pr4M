@@ -23,6 +23,9 @@ has `docker-images` and `dev-tools/` (the tooling). The engineering guide is
   screen spec in `prometheus/docs/ui/screens/`. Build only from the documented components (forms use
   `FormFields::*`), with `var(--p4m-…)` tokens only; if no component fits, ask (`needs_input`). The path-scoped rules
   in `.claude/rules/prometheus-ui-*.md` and `prometheus-styles.md` load for `prometheus/app/**` paths.
+  Styles: never add to `legacy/`; don't add new uses of a legacy class where a component exists (design-system §17); no
+  bare generic or stacked class names (`.active`, `.selected`, `.open`, `.side`, `.empty`, `.opt`, `.main`, `.search`,
+  `.header`, `.box.box-primary`).
 - Check real code dependencies before splitting or ordering issues.
 - Design: follow the layering and separation of concerns from Fowler's *Patterns of Enterprise Application
   Architecture*, and SOLID, above all Single Responsibility. Each repo's `### Design` section maps the layers.
