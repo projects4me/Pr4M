@@ -22,3 +22,11 @@
 	path = dev-tools
 	url = https://github.com/projects4me/dev-tools.git
 	branch = main
+[submodule "deltos"]
+	path = deltos
+	url = https://github.com/projects4me/deltos.git
+	branch = main
+[submodule "mnemosyne"]
+	path = mnemosyne
+	url = https://github.com/projects4me/mnemosyne.git
+	branch = main
