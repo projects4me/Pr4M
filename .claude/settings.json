@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/dev-tools/ai/hooks/guard.py\""
+            "command": "PY=python3; case \"$(uname -s)\" in MINGW*|MSYS*|CYGWIN*) PY=python ;; esac; command -v \"$PY\" >/dev/null 2>&1 || { [ \"$PY\" = python ] && PY=python3 || PY=python; }; exec \"$PY\" \"$CLAUDE_PROJECT_DIR/dev-tools/ai/hooks/guard.py\""
           }
         ]
       }
