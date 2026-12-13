@@ -33,3 +33,4 @@ description: How to run and write tests in the Projects4Me repos - suite command
 
 ## Prometheus
 Acceptance tests are Gherkin (`tests/acceptance/**/*.feature`, ember-cli-yadda) on Mirage: start from `There is no pre-existing data` / `default scenario is loaded`, add feature data with `<Model> has following details` tables, put new steps in `tests/acceptance/steps/<area>/` and register them in `steps.js`. Update the Mirage factory when a model gains attributes.
+Conventions (loaded from `.claude/rules/prometheus-tests.md` for `prometheus/tests/**`): no absence/negative assertions unless the issue asks; wait with `waitForModalClosed` after closing a modal; never swap a required test for a weaker one without proposing a follow-up issue in the hand-off.
